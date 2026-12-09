@@ -15,13 +15,6 @@
 <!-- Giới thiệu + GIF -->
 <img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-### 🔥 Về mình
-- 🔭 Đang cày các dự án về **Deep Learning (PyTorch)** và **Computer Vision**
-- 🛡️ Đang tìm hiểu và thực hành **Cybersecurity, Web Security & Linux**
-- 💻 Ngôn ngữ sử dụng chính: **Python, Java, SQL**
-- ⚡ Phương châm: *"Explosion!"* — viết code gọn, tối ưu và luôn tò mò cách mọi thứ vận hành bên dưới
-- 📫 Liên hệ: **your.email@example.com**
-
 <!-- Nút mạng xã hội -->
 <p align="left">
   <a href="https://github.com/Meguminlovecode" target="_blank">
