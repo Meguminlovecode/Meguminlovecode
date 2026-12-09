@@ -57,46 +57,16 @@ focus:
 
 ### 📊 Thống kê GitHub
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Meguminlovecode&show_icons=true&hide_border=true&title_color=FF2E2E&icon_color=FF4500&text_color=FFFFFF&bg_color=0D1117" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meguminlovecode&layout=compact&hide_border=true&title_color=FF2E2E&text_color=FFFFFF&bg_color=0D1117" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com/?user=Meguminlovecode&hide_border=true&background=0D1117&ring=FF2E2E&fire=FF4500&currStreakLabel=FF2E2E&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9E9E9E" />
 </div>
 
 <br/>
 
-<!-- Contribution Snake (Con rắn màu đỏ Crimson) -->
+<!-- Contribution Snake -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Meguminlovecode/Meguminlovecode/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Meguminlovecode/Meguminlovecode/output/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/Meguminlovecode/Meguminlovecode/output/github-contribution-grid-snake-dark.svg" />
   </picture>
-</div>
-
-<br/>
-
-<!-- Biểu đồ hoạt động tông Đỏ - Đen -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Meguminlovecode&theme=redical&hide_border=true&area=true" width="95%" />
-</div>
-
----
-
-<!-- Câu quote ngẫu nhiên -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Quote" />
-</div>
-
-<br/>
-
-<!-- Lượt xem & Footer sóng động -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Meguminlovecode&label=Profile%20Views&color=DC143C&style=for-the-badge" alt="Profile Views" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0000,50:DC143C,100:FF4500&height=100&section=footer" width="100%"/>
 </div>
